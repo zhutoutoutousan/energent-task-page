@@ -14,5 +14,6 @@ the multi-agent workflow that built it: the team of chats, the claim map, the me
 hooks, the PR-autonomy policy, the QA closed loop (issues filed automatically → swarmed → fixed by
 PR → verified and closed) and the three frontend metrics.
 
-Source code lives in a private repository — this repo contains only the production build and the
-static hub page.
+Source code (the full app, Part 1.1 product review and benchmark, agent workflow docs) lives in
+[zhutoutoutousan/energent-ai-homework](https://github.com/zhutoutoutousan/energent-ai-homework).
+This repo contains only the production build and the static hub page.
