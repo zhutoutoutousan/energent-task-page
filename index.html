@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Energent.ai Task page — agent task control panel (Part 1.2 implementation)." />
+    <meta name="theme-color" content="#F4F7FA" />
+    <link rel="icon" type="image/svg+xml" href="/energent-task-page/favicon.svg" />
+    <title>Energent · Task</title>
+    <script>
+      // Apply the persisted theme before first paint (no flash of wrong theme).
+      // Key and values match app.energent.ai: energent-ui-theme = light | dark | system.
+      (function () {
+        try {
+          var theme = localStorage.getItem('energent-ui-theme') || 'system';
+          var isDark =
+            theme === 'dark' ||
+            (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.add(isDark ? 'dark' : 'light');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#0F172A' : '#F4F7FA');
+        } catch (_) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/energent-task-page/assets/index-DEPotw7K.js"></script>
+    <link rel="modulepreload" crossorigin href="/energent-task-page/assets/vendor-react-CYB-yf_v.js">
+    <link rel="modulepreload" crossorigin href="/energent-task-page/assets/vendor-query-CuTWqVyt.js">
+    <link rel="modulepreload" crossorigin href="/energent-task-page/assets/vendor-markdown-DMu5aTQs.js">
+    <link rel="modulepreload" crossorigin href="/energent-task-page/assets/vendor-highlight-SCDFAQiJ.js">
+    <link rel="modulepreload" crossorigin href="/energent-task-page/assets/vendor-router-DOQC5Dwm.js">
+    <link rel="stylesheet" crossorigin href="/energent-task-page/assets/index-Ccp2QKu5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  
+<style>
+  .how-i-work-fab{position:fixed;right:20px;bottom:20px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;background:#2563eb;color:#fff !important;font:600 13px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none !important;letter-spacing:.01em;box-shadow:0 8px 24px rgba(37,99,235,.38),0 1px 2px rgba(15,23,42,.25);transition:transform .15s ease,filter .15s ease}
+  .how-i-work-fab:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .how-i-work-fab:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
+  .how-i-work-fab i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#bbf7d0}
+  @media (max-width:640px){.how-i-work-fab{right:12px;bottom:84px;padding:10px 14px}}
+</style>
+<a id="how-i-work-fab" class="how-i-work-fab" href="/energent-task-page/hub/" aria-label="How I work — open the hub page that explains how this was built"><i aria-hidden="true"></i>How I work <span aria-hidden="true">&#8599;</span></a>
+</body>
+</html>
